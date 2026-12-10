@@ -113,3 +113,6 @@ By analysing sales performance, customer activity, marketing channels, geographi
 **Tool:** Microsoft Power BI
 
 **Author:** Divya Singh
+
+## Screenshots/ Demos
+ttps://github.com/divya-singh2026/E-Commerce-Sales/blob/main/E-commerce%20Sales.xlsx.pbix
